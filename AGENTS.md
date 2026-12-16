@@ -3,7 +3,7 @@
 ## Purpose
 
 `gepa_framework` owns the reusable GEPA optimizer framework extracted from the
-source evidence in `/home/home/p/g/n/gepa_ex`.
+source evidence in `gepa_ex`.
 
 ## Boundaries
 
